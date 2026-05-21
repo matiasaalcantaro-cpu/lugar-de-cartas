@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca para Abril mi amor</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+  </div>
+  <div class="container">
+    <section class="word-header">
+      <div class="word-title-bar">
+        <div class="icon">A</div>
+        <div>
+          <h1>Biblioteca para Abril mi amor</h1>
+          <p class="header-subtitle">Un lugar suave y mágico donde guardo cartas, poemas y recuerdos de amor.</p>
+        </div>
+      </div>
+
+      <div class="hero">
+        <p>Escribe el título de tu nuevo texto, dedica palabras a Abril y guarda tu recuerdo en esta biblioteca hecha con amor.</p>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="galeria.html">Galería de imágenes</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="panel">
+      <section class="card">
+        <label for="documentTitle">Título del nuevo texto</label>
+        <input id="documentTitle" type="text" placeholder="El título del nuevo texto" />
+
+        <label for="documentContent" style="margin-top: 18px;">Dedicatoria para Abril</label>
+        <textarea id="documentContent" placeholder="Escribe aquí una carta, un poema o una nota de amor para Abril..."></textarea>
+
+        <div class="actions">
+          <button id="saveButton" class="btn btn-primary">Guardar en la biblioteca</button>
+          <button id="clearButton" class="btn btn-secondary">Limpiar texto</button>
+          <span class="count" id="savedCount">Recuerdos guardados: 0</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="list-header">
+          <div>
+            <h2 style="margin:0; font-size:1.15rem;">Mis recuerdos para Abril</h2>
+            <p style="margin:6px 0 0; color: var(--muted);">Aquí se guardan tus cartas, poemas, notas románticas y momentos especiales.</p>
+          </div>
+          <button id="clearStorageButton" class="btn btn-secondary">Eliminar todo</button>
+        </div>
+
+        <div class="list-tools">
+          <input id="searchInput" type="text" placeholder="Busca por título, palabra o sentimiento..." />
+          <button id="sortButton" class="btn btn-primary btn-sm">Ordenar: más recientes</button>
+        </div>
+
+        <div class="entries" id="entriesList">
+          <div class="empty-state">No hay recuerdos guardados todavía. Escribe una dedicatoria para Abril y guarda tu primer tesoro.</div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

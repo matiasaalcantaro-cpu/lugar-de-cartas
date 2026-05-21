@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería de imágenes para Abril</title>
+  <link rel="stylesheet" href="galeria.css" />
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+  </div>
+  <button id="football" class="football" aria-label="Pelota de fútbol animada"></button>
+  <div class="container">
+    <section class="word-header">
+      <div class="word-title-bar">
+        <div class="icon">G</div>
+        <div>
+          <h1>Galería de imágenes para Abril</h1>
+          <p class="header-subtitle">Sube tus propias fotos desde la página y guárdalas como recuerdos especiales.</p>
+        </div>
+      </div>
+
+      <div class="hero">
+        <p>Selecciona una o varias imágenes desde tu equipo para guardarlas en la galería de Abril.</p>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="abril.html">Volver a la biblioteca</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card gallery-panel">
+      <div class="upload-row">
+        <label class="file-label" for="imageInput">Selecciona tus imágenes</label>
+        <div class="file-picker">
+          <input id="imageInput" type="file" accept="image/*" multiple />
+          <label class="file-button" for="imageInput">Subir fotos</label>
+          <span class="file-hint">Elige una o varias imágenes</span>
+        </div>
+        <button id="uploadButton" class="btn btn-primary">Guardar en galería</button>
+      </div>
+
+      <div class="gallery-info" id="galleryCount">Fotos guardadas: 0</div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="empty-state">No hay imágenes guardadas todavía. Usa el botón para subir tus recuerdos.</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="galeria.js" defer></script>
+</body>
+</html>
